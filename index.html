@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Profile Card</title>
+</head>
+<body>
+
+    <article data-testid="test-profile-card">
+        <figure class="profile-visual">
+            <img 
+                src="/images/IMG_0242.JPG" 
+                alt="Portrait of Adeyeye Boluwatife, a frontend developer smiling" 
+                data-testid="test-user-avatar"
+            >
+        </figure>
+
+        <div class="profile-content">
+            <header>
+                <h2 data-testid="test-user-name">Adeyeye Boluwatife</h2>
+            </header>
+
+            <p data-testid="test-user-bio">
+                A Frontend developer passionate about creating accessible web experiences. 
+                I also love writing technical articles.
+            </p>
+
+            <div class="time-container" aria-live="polite">
+                Current Epoch: <span data-testid="test-user-time">0</span> ms
+            </div>
+
+            <div class="lists-container">
+                <section>
+                    <h3>Hobbies</h3>
+                    <ul data-testid="test-user-hobbies">
+                        <li>Playing Video games</li>
+                        <li>Watching Tutorial videos</li>
+                        <li>Playing football</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3>Dislikes</h3>
+                    <ul data-testid="test-user-dislikes">
+                        <li>Power Outage</li>
+                        <li>Holding grudges</li>
+                        <li>Slow network</li>
+                    </ul>
+                </section>
+            </div>
+
+            <nav aria-label="Social Media Links">
+                <div data-testid="test-user-social-links">
+                    <a href="https://x.com/scribencode1" target="_blank" rel="noopener noreferrer" class="social-link" data-testid="test-user-social-twitter">Twitter</a>
+                    <a href="https://github.com/scribeNcode" target="_blank" rel="noopener noreferrer" class="social-link" data-testid="test-user-social-github">GitHub</a>
+                    <a href="https://github.com/scribeNcode" target="_blank" rel="noopener noreferrer" class="social-link" data-testid="test-user-social-linkedin">LinkedIn</a>
+                </div>
+            </nav>
+        </div>
+    </article>
+</body>
+</html>
